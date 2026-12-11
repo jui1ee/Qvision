@@ -35,7 +35,7 @@ This project investigates a hybrid quantum–classical approach to binary handwr
 
 | | |
 |---|---|
-| ![Depth ablation](plots/depth_ablation_validation.png) | ![Confusion matrix](plots/confusion_matrix.png) |
+| ![Depth ablation](plots/depth_ablation.png) | ![Confusion matrix](plots/confusion_matrix.png) |
 
 ## Discussion
 
