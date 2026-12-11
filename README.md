@@ -62,15 +62,3 @@ This project investigates a hybrid quantum–classical approach to binary handwr
 - Compare alternative encodings and entangling ansätze.
 - Explore a QCNN or a larger computer-vision dataset.
 
-## Reproducibility
-
-Run `QVision.ipynb` (Colab or Jupyter) top to bottom. Install cell: `%pip -q install pennylane==0.45.1 scikit-learn matplotlib pandas ipywidgets`.
-
-| Item | Value |
-|---|---|
-| Date run | _fill in_ |
-| Runtime | Colab, CPU build of PyTorch; exact type _fill in_ |
-| PennyLane / PyTorch | 0.45.1 / 2.14.1+cpu |
-| scikit-learn / NumPy / pandas | _fill in_ |
-| Seed / sample cap | 42 / 120 per class |
-| Epochs / batch size / learning rate | 6 / 24 / 0.02 |
